@@ -1,0 +1,14 @@
+# Aucune dépendance externe requise!
+# Le jeu utilise uniquement la bibliothèque standard Python
+
+# Python 3.6+ avec tkinter (inclus par défaut)
+# tkinter est inclus dans toutes les installations Python standard
+
+# Pour vérifier que tkinter est disponible :
+# python3 -c "import tkinter; print('tkinter disponible!')"
+
+# Si tkinter n'est pas disponible (rare), installer avec :
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# CentOS/RHEL: sudo yum install tkinter
+# macOS: tkinter est inclus avec Python
+# Windows: tkinter est inclus avec Python
